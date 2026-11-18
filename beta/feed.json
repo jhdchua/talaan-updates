@@ -1,0 +1,16 @@
+{
+  "format": "talaan-feed-v1",
+  "product": "Talaan by GAPA",
+  "channel": "beta",
+  "platform": "windows-x64",
+  "sequence": 1,
+  "published": "2026-11-18T22:22:21.942400Z",
+  "expires": "2027-01-17T22:22:21.942400Z",
+  "latest": {
+    "version": "1.1.0+27",
+    "minFrom": "1.1.0+26",
+    "file": "Talaan-Update-1.1.0+27.talaanupdate",
+    "bytes": 48839383,
+    "sha256": "b0b8b7ea18258998c66703f75d4c60d4e2b7537226452c19c82cdcb68a36eae7"
+  }
+}
