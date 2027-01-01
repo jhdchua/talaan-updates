@@ -3,14 +3,14 @@
   "product": "Talaan by GAPA",
   "channel": "beta",
   "platform": "windows-x64",
-  "sequence": 17,
-  "published": "2026-12-30T08:04:21.045680Z",
-  "expires": "2027-02-28T08:04:21.045680Z",
+  "sequence": 19,
+  "published": "2027-01-01T15:00:51.982337Z",
+  "expires": "2027-03-02T15:00:51.982337Z",
   "latest": {
-    "version": "1.3.11+37",
+    "version": "1.4.1+38",
     "minFrom": "1.3.4+37",
-    "file": "Talaan-Update-1.3.11+37.talaanupdate",
-    "bytes": 52866830,
-    "sha256": "670ee6ee2bd41470cdcae0ebddac2029eec6395c60d73250c45afe9c098dbce8"
+    "file": "Talaan-Update-1.4.1+38.talaanupdate",
+    "bytes": 54334264,
+    "sha256": "ea200267577251e2a4b4f1831213497ddaa2d59523f543281e16ac4b1bc41e63"
   }
 }
